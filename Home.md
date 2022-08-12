@@ -1,6 +1,6 @@
 # Official ChATBot Wiki
 ## Reactions:
-### ·Cat
+### ·[Cat](https://github.com/EncubedGaming/ChATBot/wiki/Cat)
 ### ·Lemon
 ### ·Dice
 ## Commands:
