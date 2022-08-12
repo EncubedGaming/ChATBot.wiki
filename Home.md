@@ -1,9 +1,9 @@
 # Official ChATBot Wiki
 ## Reactions:
-·Cat
-·Lemon
-·Dice
+### ·Cat
+### ·Lemon
+### ·Dice
 ## Commands:
-!starmsg
+### ·!starmsg
 ## Shop:
-Item Shop
+### ·Item Shop
