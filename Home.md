@@ -1,8 +1,9 @@
-Reactions:
+# Official ChATBot Wiki
+## Reactions:
 Cat
 Lemon
 Dice
-Commands:
+## Commands:
 !starmsg
-Shop:
+## Shop:
 Item Shop
