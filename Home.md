@@ -1,7 +1,7 @@
 # Official ChATBot Wiki
 ## Reactions:
 ### ·[Cat](https://github.com/EncubedGaming/ChATBot/wiki/Cat)
-### ·Lemon
+### ·[Lemon](https://github.com/EncubedGaming/ChATBot/wiki/Lemon)
 ### ·Dice
 ## Commands:
 ### ·!starmsg
