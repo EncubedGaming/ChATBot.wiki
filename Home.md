@@ -5,5 +5,5 @@
 ### ·Dice
 ## Commands:
 ### ·!starmsg
-## Shop:
-### ·Item Shop
+## Shops:
+### ·[Item Shop](https://github.com/EncubedGaming/ChATBot/wiki/Item-Shop)
