@@ -1,8 +1,8 @@
 # Official ChATBot Wiki
 ## Reactions:
-Cat
-Lemon
-Dice
+Cat\n
+Lemon\n
+Dice\n
 ## Commands:
 !starmsg
 ## Shop:
